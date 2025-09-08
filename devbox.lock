@@ -2,234 +2,234 @@
   "lockfile_version": "1",
   "packages": {
     "github:NixOS/nixpkgs/nixpkgs-unstable": {
-      "last_modified": "2025-08-10T04:38:50Z",
-      "resolved": "github:NixOS/nixpkgs/641d909c4a7538f1539da9240dedb1755c907e40?lastModified=1754800730"
+      "last_modified": "2025-09-03T14:58:13Z",
+      "resolved": "github:NixOS/nixpkgs/c6a788f552b7b7af703b1a29802a7233c0067908?lastModified=1756911493"
     },
     "just@latest": {
-      "last_modified": "2025-01-29T07:48:22Z",
-      "resolved": "github:NixOS/nixpkgs/9a5db3142ce450045840cc8d832b13b8a2018e0c#just",
+      "last_modified": "2025-07-28T17:09:23Z",
+      "resolved": "github:NixOS/nixpkgs/648f70160c03151bc2121d179291337ad6bc564b#just",
       "source": "devbox-search",
-      "version": "1.39.0",
+      "version": "1.42.4",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/p0008v5xghjbvinj1cb0drlpa3ljgwps-just-1.39.0",
+              "path": "/nix/store/rfqsf7a8dym7bxd8bjfhndnmx7gvbgph-just-1.42.4",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/pw81j3fwbq1agy0ai1cqzqffjbjffjm2-just-1.39.0-man",
+              "path": "/nix/store/gih21nbjpx4ip4d4l2h0g3hi6664k147-just-1.42.4-man",
               "default": true
             },
             {
               "name": "doc",
-              "path": "/nix/store/vysi0rsapljs8nm13qd1q1m8x0rd1p70-just-1.39.0-doc"
+              "path": "/nix/store/pq9fksdkn6sbq3lli4z5y37085d5l43d-just-1.42.4-doc"
             }
           ],
-          "store_path": "/nix/store/p0008v5xghjbvinj1cb0drlpa3ljgwps-just-1.39.0"
+          "store_path": "/nix/store/rfqsf7a8dym7bxd8bjfhndnmx7gvbgph-just-1.42.4"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/k9586qna4zpwhnsn76x2p7g6nm0vhgbv-just-1.39.0",
+              "path": "/nix/store/8xcqlacbwjfz518ca5hgjrf8208wjp8g-just-1.42.4",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/ji62wi00zgj4vrpwywkdl8kwykv19i6n-just-1.39.0-man",
+              "path": "/nix/store/83901a2c4v4cgv1b2kx7l6m9wd174sp8-just-1.42.4-man",
               "default": true
             },
             {
               "name": "doc",
-              "path": "/nix/store/3i3dk8bjyz4q9wawm1dkv1vk0sl7gbzj-just-1.39.0-doc"
+              "path": "/nix/store/z7vj1b56v3z7i64r20aa8y61ayqppqfp-just-1.42.4-doc"
             }
           ],
-          "store_path": "/nix/store/k9586qna4zpwhnsn76x2p7g6nm0vhgbv-just-1.39.0"
+          "store_path": "/nix/store/8xcqlacbwjfz518ca5hgjrf8208wjp8g-just-1.42.4"
         },
         "x86_64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/s4w13zxwnly9z9j499fypx7kx7iffzfq-just-1.39.0",
+              "path": "/nix/store/xv86najr5k1r4fvg6yf8ha3m8b6bhdbj-just-1.42.4",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/06ppryxxfnzklbxka8ycz8cabbklscpr-just-1.39.0-man",
+              "path": "/nix/store/1xj03nldjkkhgkih64iyakgfdj6pxwrx-just-1.42.4-man",
               "default": true
             },
             {
               "name": "doc",
-              "path": "/nix/store/rlv196k7vyi2g9gb0g0dbg34xh27nppg-just-1.39.0-doc"
+              "path": "/nix/store/cbqy754s1xm921iw2gg97pmg9q6n7nd5-just-1.42.4-doc"
             }
           ],
-          "store_path": "/nix/store/s4w13zxwnly9z9j499fypx7kx7iffzfq-just-1.39.0"
+          "store_path": "/nix/store/xv86najr5k1r4fvg6yf8ha3m8b6bhdbj-just-1.42.4"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/vnyj5n5pgljwmwb9a4938hhry4w4fylk-just-1.39.0",
+              "path": "/nix/store/wnbn0xb6mzzbl594d51hqqvch1lnzhpb-just-1.42.4",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/fsn8pwjpszqywx364njl1bx6zk5rgrhd-just-1.39.0-man",
+              "path": "/nix/store/bhry505vmc1rfpnr9yn1486488nsbpsg-just-1.42.4-man",
               "default": true
             },
             {
               "name": "doc",
-              "path": "/nix/store/bnxwbxb6mlyi0x8xfgh05j82w5z2szaw-just-1.39.0-doc"
+              "path": "/nix/store/h5p6n1hg051hjs02jwlvbndlmx73nj45-just-1.42.4-doc"
             }
           ],
-          "store_path": "/nix/store/vnyj5n5pgljwmwb9a4938hhry4w4fylk-just-1.39.0"
+          "store_path": "/nix/store/wnbn0xb6mzzbl594d51hqqvch1lnzhpb-just-1.42.4"
         }
       }
     },
     "podman@latest": {
-      "last_modified": "2025-02-05T05:41:33Z",
-      "resolved": "github:NixOS/nixpkgs/5b2753b0356d1c951d7a3ef1d086ba5a71fff43c#podman",
+      "last_modified": "2025-08-04T20:54:38Z",
+      "resolved": "github:NixOS/nixpkgs/cab778239e705082fe97bb4990e0d24c50924c04#podman",
       "source": "devbox-search",
-      "version": "5.3.1",
+      "version": "5.5.2",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/11hy9xva4vgswd0w93hca2nizb3nwhd7-podman-5.3.1",
+              "path": "/nix/store/d4qsjh71z5imdjn4fkixfq040i0l56bz-podman-5.5.2",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/5dh5gy810raj73jydyll06s2cdlfzbk3-podman-5.3.1-man",
+              "path": "/nix/store/lzqbp5rjw8zldnwy7zzzp6z5lffilsmh-podman-5.5.2-man",
               "default": true
             }
           ],
-          "store_path": "/nix/store/11hy9xva4vgswd0w93hca2nizb3nwhd7-podman-5.3.1"
+          "store_path": "/nix/store/d4qsjh71z5imdjn4fkixfq040i0l56bz-podman-5.5.2"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/gihax91n8a2h9wkgcav3a1979y4dnhmq-podman-5.3.1",
+              "path": "/nix/store/rq6rlyb9ihran9jqsadq6rgv5vc5ri1h-podman-5.5.2",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/v8z0l57v8jl2ghqri361dic8dmajr4wb-podman-5.3.1-man",
+              "path": "/nix/store/b81md27ig417wpqmgpj6a6lzb3vcd0b6-podman-5.5.2-man",
               "default": true
             }
           ],
-          "store_path": "/nix/store/gihax91n8a2h9wkgcav3a1979y4dnhmq-podman-5.3.1"
+          "store_path": "/nix/store/rq6rlyb9ihran9jqsadq6rgv5vc5ri1h-podman-5.5.2"
         },
         "x86_64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/csx95i2q2w9krmyyh3q29zm6357zgbyy-podman-5.3.1",
+              "path": "/nix/store/in7kybnm92wgpkz9vrdpwq6a4z2vzcqb-podman-5.5.2",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/gxy8z9lmffm8hvrs8n8aj2sqanp5ignh-podman-5.3.1-man",
+              "path": "/nix/store/gw2ia71qbhxnjf5xw2qa66kih03k0543-podman-5.5.2-man",
               "default": true
             }
           ],
-          "store_path": "/nix/store/csx95i2q2w9krmyyh3q29zm6357zgbyy-podman-5.3.1"
+          "store_path": "/nix/store/in7kybnm92wgpkz9vrdpwq6a4z2vzcqb-podman-5.5.2"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/swn6a408a5b475314wd9i0gdpjqqm15n-podman-5.3.1",
+              "path": "/nix/store/la6fdv93ng406rl4rkc372f0l7qbx51p-podman-5.5.2",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/qb7km0a0vaqb52imzcrwakvd1i3r2zs9-podman-5.3.1-man",
+              "path": "/nix/store/3w7yy7xg9lzirnnk30dahcblfnxr4ldx-podman-5.5.2-man",
               "default": true
             }
           ],
-          "store_path": "/nix/store/swn6a408a5b475314wd9i0gdpjqqm15n-podman-5.3.1"
+          "store_path": "/nix/store/la6fdv93ng406rl4rkc372f0l7qbx51p-podman-5.5.2"
         }
       }
     },
     "qemu@latest": {
-      "last_modified": "2025-01-19T08:16:51Z",
-      "resolved": "github:NixOS/nixpkgs/50165c4f7eb48ce82bd063e1fb8047a0f515f8ce#qemu",
+      "last_modified": "2025-08-11T23:54:17Z",
+      "resolved": "github:NixOS/nixpkgs/5a983011e0f4b3b286aaa73e011ce32b1449a528#qemu",
       "source": "devbox-search",
-      "version": "9.2.0",
+      "version": "10.0.2",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/zgf31a4ixzjd3k55hbp93r4hn6w0yw2n-qemu-9.2.0",
+              "path": "/nix/store/y6jf2k8yk7h4d85fym3knzn8jfrykf6b-qemu-10.0.2",
               "default": true
             },
             {
               "name": "doc",
-              "path": "/nix/store/c9fhqkgvv8d8kcd0n2069nfp6510m5g2-qemu-9.2.0-doc"
+              "path": "/nix/store/kvansnpphcml50ya80hn7wg8srmc70af-qemu-10.0.2-doc"
             }
           ],
-          "store_path": "/nix/store/zgf31a4ixzjd3k55hbp93r4hn6w0yw2n-qemu-9.2.0"
+          "store_path": "/nix/store/y6jf2k8yk7h4d85fym3knzn8jfrykf6b-qemu-10.0.2"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/5c8xz7dy44dsj3g67x477c8qidmbhirf-qemu-9.2.0",
+              "path": "/nix/store/w9ac8qfvhigvafgb3g6bb0zb3j73ag1f-qemu-10.0.2",
               "default": true
             },
             {
-              "name": "ga",
-              "path": "/nix/store/dpg7hdh2idivw7hnrc468isnvvz18i64-qemu-9.2.0-ga"
+              "name": "doc",
+              "path": "/nix/store/az9crpiaaf5pi19z3pf9gqfm1z8him9b-qemu-10.0.2-doc"
             },
             {
-              "name": "doc",
-              "path": "/nix/store/k5yc55i37kc93yffvxbydijgvi9sghzf-qemu-9.2.0-doc"
+              "name": "ga",
+              "path": "/nix/store/n6pr5lcnsjd50x8kpkyw2k3c8m8m0mn5-qemu-10.0.2-ga"
             }
           ],
-          "store_path": "/nix/store/5c8xz7dy44dsj3g67x477c8qidmbhirf-qemu-9.2.0"
+          "store_path": "/nix/store/w9ac8qfvhigvafgb3g6bb0zb3j73ag1f-qemu-10.0.2"
         },
         "x86_64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/9wdw119iq30hf3rgwpbh1yi5alg09sip-qemu-9.2.0",
+              "path": "/nix/store/8h9razl3fr6b6kh9c9yc7ibncqfhca70-qemu-10.0.2",
               "default": true
             },
             {
               "name": "doc",
-              "path": "/nix/store/qkwls5rk1w42kgvf6a7p9bs6r8hsmwfb-qemu-9.2.0-doc"
+              "path": "/nix/store/krnf6xifmyhimhc262rm4nw03iddlklg-qemu-10.0.2-doc"
             }
           ],
-          "store_path": "/nix/store/9wdw119iq30hf3rgwpbh1yi5alg09sip-qemu-9.2.0"
+          "store_path": "/nix/store/8h9razl3fr6b6kh9c9yc7ibncqfhca70-qemu-10.0.2"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/mhgscbah5hlrcsl90ks0x14jyy10h7bn-qemu-9.2.0",
+              "path": "/nix/store/bj6n0ifr6phpiyd38fzvd75y6gfzgd8k-qemu-10.0.2",
               "default": true
             },
             {
+              "name": "debug",
+              "path": "/nix/store/zsp68njzcxn88qsimbvabfkn0w30v8nr-qemu-10.0.2-debug"
+            },
+            {
               "name": "doc",
-              "path": "/nix/store/mkhsc3sl7xxvx3xc6vc6xsnxkmfxy4c2-qemu-9.2.0-doc"
+              "path": "/nix/store/2394nr3ksymscznhfln5d6r2zam05mmc-qemu-10.0.2-doc"
             },
             {
               "name": "ga",
-              "path": "/nix/store/y0lj3qpb4bqsj9hmi47wld5dmz6c0jnw-qemu-9.2.0-ga"
-            },
-            {
-              "name": "debug",
-              "path": "/nix/store/c6hcgvr16b12jkd9zvd47ixlsbj4gcag-qemu-9.2.0-debug"
+              "path": "/nix/store/qqq45cvw40a2y9alhqg9fyzmp1i4kgrp-qemu-10.0.2-ga"
             }
           ],
-          "store_path": "/nix/store/mhgscbah5hlrcsl90ks0x14jyy10h7bn-qemu-9.2.0"
+          "store_path": "/nix/store/bj6n0ifr6phpiyd38fzvd75y6gfzgd8k-qemu-10.0.2"
         }
       }
     }
